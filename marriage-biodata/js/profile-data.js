@@ -120,6 +120,7 @@ window.PROFILE = {
     ],
     details: [
       { label: { ta: 'உடன்பிறந்தோர்', en: 'Siblings' }, value: { ta: 'இளைய சகோதரர் - 1 (திருமணமாகாதவர்)', en: '1 younger brother (unmarried)' } },
+      { label: { ta: 'சகோதரர் வேலை', en: "Brother's occupation" }, value: 'Software Developer, Zoho, Chennai' },
       { label: { ta: 'சொத்து விவரம்', en: 'Property' }, value: { ta: 'சொந்த வீடு உள்ளது.', en: 'Own house' } }
     ]
   },
