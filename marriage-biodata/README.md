@@ -42,9 +42,9 @@ The folder is ready to deploy as a static site.
 2. **Search engines.** The site is link-only: search engines are asked not to index the page or
    its photos (`<meta name="robots">` in `index.html` plus an `X-Robots-Tag` header in
    `vercel.json` / `netlify.toml`). To allow indexing, remove all three.
-3. **Link previews.** WhatsApp and Facebook need an absolute image URL. After deploying, change
-   `og:image` in `index.html` to the full address, e.g.
-   `https://your-site.netlify.app/assets/images/gowtham-garden-600.jpg`.
+3. **Link previews.** WhatsApp and Facebook need an absolute image URL. `og:url` and `og:image` in
+   `index.html` point at https://gowtham-zeta.vercel.app; update both if the site moves to another
+   address or a custom domain.
 
 ## Editing the profile
 
