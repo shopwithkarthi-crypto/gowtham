@@ -25,8 +25,9 @@ The folder is ready to deploy as a static site.
 
 - **Netlify:** drag the `marriage-biodata` folder onto https://app.netlify.com/drop, or connect a Git repo
   (`netlify.toml` sets the publish directory and cache headers).
-- **Vercel:** `npx vercel` inside the folder, or import the repo. The framework preset is "Other", with no build command
-  (`vercel.json` adds cache and security headers).
+- **Vercel:** import the repo at https://vercel.com/new and set **Root Directory** to `marriage-biodata`
+  (the site lives in a subfolder of the repo). Framework preset "Other", no build command, no output
+  directory. `vercel.json` adds cache, security and noindex headers. Each push to `main` redeploys.
 - Any other static host (GitHub Pages, Cloudflare Pages, shared hosting) works too.
 
 ### Before publishing publicly
@@ -38,11 +39,9 @@ The folder is ready to deploy as a static site.
    This removes the phone number, the call/WhatsApp/copy buttons and the address from the page,
    the navigation and the PDF. The values still exist in `profile-data.js` itself, so for full
    privacy also delete them from the `contact` block.
-2. **Search engines.** The page is indexable by default. If it should only be shared by link,
-   add this inside `<head>` in `index.html`:
-   ```html
-   <meta name="robots" content="noindex">
-   ```
+2. **Search engines.** The site is link-only: search engines are asked not to index the page or
+   its photos (`<meta name="robots">` in `index.html` plus an `X-Robots-Tag` header in
+   `vercel.json` / `netlify.toml`). To allow indexing, remove all three.
 3. **Link previews.** WhatsApp and Facebook need an absolute image URL. After deploying, change
    `og:image` in `index.html` to the full address, e.g.
    `https://your-site.netlify.app/assets/images/gowtham-garden-600.jpg`.
