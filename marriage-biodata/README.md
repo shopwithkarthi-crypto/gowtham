@@ -43,7 +43,7 @@ The folder is ready to deploy as a static site.
    its photos (`<meta name="robots">` in `index.html` plus an `X-Robots-Tag` header in
    `vercel.json` / `netlify.toml`). To allow indexing, remove all three.
 3. **Link previews.** WhatsApp and Facebook need an absolute image URL. `og:url` and `og:image` in
-   `index.html` point at https://gowtham-zeta.vercel.app; update both if the site moves to another
+   `index.html` point at https://gowtham-biodata.vercel.app; update both if the site moves to another
    address or a custom domain.
 
 ## Editing the profile
