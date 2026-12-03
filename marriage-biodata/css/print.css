@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Print stylesheet
+   Printing (or "Save as PDF" in the browser's print dialog) outputs the same
+   single-page A4 biodata used by the Download button. The interactive site
+   (navigation, buttons, gallery, animations) is hidden.
+   ========================================================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+html,
+body {
+  width: 210mm;
+  height: 297mm;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #FFF9EF !important;
+}
+
+/* Hide everything except the A4 sheet */
+body > *:not(.sheet-stage) { display: none !important; }
+
+*,
+*::before,
+*::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+.sheet-stage {
+  position: static !important;
+  left: auto !important;
+  width: 210mm !important;
+}
+
+.sheet {
+  width: 210mm !important;
+  height: 297mm !important;
+  margin: 0 !important;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Never print the English/Tamil copy that is not selected */
+html[data-lang="ta"] .sheet [data-l="en"],
+html[data-lang="en"] .sheet [data-l="ta"] { display: none !important; }

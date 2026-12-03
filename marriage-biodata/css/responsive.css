@@ -1,0 +1,152 @@
+/* ==========================================================================
+   Responsive overrides (mobile-first: each block widens the layout)
+   480 · 640 · 768 · 900 · 1024 · 1240
+   ========================================================================== */
+
+/* Phones: the lotus mark stands in for the name so the language switch fits */
+@media (max-width: 519.98px) {
+  .brand-name { display: none; }
+}
+
+/* Very small phones */
+@media (max-width: 359.98px) {
+  :root { --gutter: .75rem; }
+  .ledger-row { grid-template-columns: 1fr; row-gap: .15rem; }
+  .invite-card { padding-inline: .75rem; }
+}
+
+@media (min-width: 480px) {
+  .hero-actions,
+  .contact-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: auto;
+  }
+  .gallery-item { flex-basis: 62%; }
+}
+
+@media (min-width: 640px) {
+  :root { --gutter: 1.5rem; }
+
+  .btn-compact-label { display: inline; }
+
+  /* Gallery becomes a grid: all three photos at their native 3:4 ratio */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+  .gallery-item { flex: none; }
+
+  .career-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .career-grid > :first-child { grid-column: 1 / -1; }
+
+  .expect-list { grid-template-columns: 1fr 1fr; gap: 0; }
+  .expect-item { padding-inline: 1.5rem; }
+  .expect-item + .expect-item { border-left: 1px solid var(--line); }
+  .expect-card { padding-block: 3.75rem; }
+
+  .invite-card { padding: 3rem 2.5rem 3.25rem; }
+  .corner { width: 56px; height: 56px; }
+}
+
+@media (min-width: 768px) {
+  .ledger--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ledger--two > .ledger-row:nth-child(2) { border-top: 1px solid var(--line-soft); }
+
+  .parents {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .parent { height: 100%; display: grid; align-content: center; padding: 2.25rem 1.75rem; }
+  .parents-knot { display: block; }
+
+  .horo-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .horo-fact { border-bottom: 0; }
+  .horo-fact:nth-child(odd) { border-right: 0; }
+  .horo-fact + .horo-fact { border-left: 1px solid rgba(197, 160, 89, .5); }
+  .horo-facts { border-bottom: 1px solid rgba(197, 160, 89, .5); }
+}
+
+@media (min-width: 900px) {
+  :root { --gutter: 2rem; --header-h: 72px; }
+
+  .hero { padding-block: 2rem 0; }
+  .invite-card { padding: 3.5rem 4rem 3.75rem; }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    grid-template-areas:
+      "intro portrait"
+      "identity portrait";
+    align-items: end;
+    column-gap: 3.5rem;
+    row-gap: 1.75rem;
+  }
+  .hero-intro { align-self: end; }
+  .hero-identity { align-self: start; }
+  .hero-portrait {
+    width: clamp(290px, 28vw, 370px);
+    align-self: center;
+  }
+  .hero-lotus { top: 14%; }
+
+  .charts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
+  .chart { max-width: 460px; }
+
+  .contact-card { gap: 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .career-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .career-grid > * { grid-column: span 2; }
+  .career-grid > :nth-child(4),
+  .career-grid > :nth-child(5) { grid-column: span 3; }
+  .career-grid > :first-child { grid-column: span 2; }
+}
+
+/* Wide desktop: inline navigation */
+@media (min-width: 1240px) {
+  .nav-toggle { display: none; }
+  .primary-nav {
+    position: static;
+    display: block;
+    background: none;
+    border: 0;
+    box-shadow: none;
+  }
+  .primary-nav ul {
+    display: flex;
+    gap: 1.35rem;
+    width: auto;
+    padding: 0;
+  }
+  .primary-nav a {
+    position: relative;
+    padding: .4rem 0;
+    border: 0;
+    font-size: var(--fs-sm);
+    color: var(--ink-soft);
+  }
+  .primary-nav a:hover { color: var(--maroon); }
+  .primary-nav a.is-active { color: var(--maroon); font-weight: 600; }
+  .primary-nav a.is-active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 2px;
+    background: var(--gold);
+  }
+}
+
+/* Touch devices: no hover-only affordances */
+@media (hover: none) {
+  .btn-gold:hover { background: var(--gold); }
+}

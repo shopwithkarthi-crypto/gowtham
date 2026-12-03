@@ -1,0 +1,1274 @@
+/* ==========================================================================
+   Fonts · self-hosted Google Fonts (SIL OFL 1.1, see assets/fonts/)
+   Playfair Display (Latin display) + Noto Sans Tamil (Tamil + body).
+   Static weights, not variable fonts: Safari's canvas (used for the PDF)
+   ignores the weight axis of variable fonts.
+   ========================================================================== */
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-400-tamil.woff2") format("woff2");
+  unicode-range: U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-500-tamil.woff2") format("woff2");
+  unicode-range: U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-500-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-500-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-600-tamil.woff2") format("woff2");
+  unicode-range: U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-700-tamil.woff2") format("woff2");
+  unicode-range: U+0964-0965, U+0B82-0BFA, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Noto Sans Tamil";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/noto-sans-tamil-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-400italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-400italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-500italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-500italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-500-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-500-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ==========================================================================
+   Marriage biodata · base styles (mobile first)
+   Breakpoint overrides live in responsive.css, print rules in print.css.
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --maroon: #641E2D;
+  --maroon-deep: #4B1622;
+  --maroon-ink: #3A1019;
+  --gold: #C5A059;
+  --gold-ink: #8A6A2B;          /* gold for small text on ivory (AA contrast) */
+  --gold-soft: #E7D5AE;
+  --gold-wash: #F7EDD8;
+  --ivory: #FFF9EF;
+  --ivory-raised: #FFFDF8;
+  --ink: #2E1D20;
+  --ink-soft: #5E4A4E;
+  --on-maroon: #FFF9EF;
+  --on-maroon-soft: rgba(255, 249, 239, .74);
+  --line: rgba(197, 160, 89, .6);
+  --line-soft: rgba(197, 160, 89, .32);
+
+  /* Type */
+  --font-display: "Playfair Display", "Noto Sans Tamil", Georgia, "Times New Roman", serif;
+  --font-body: "Noto Sans Tamil", "Nirmala UI", "Latha", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-xs: .8125rem;
+  --fs-sm: .9375rem;
+  --fs-base: 1.0625rem;
+  --fs-md: 1.25rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: clamp(1.625rem, 1.3rem + 1.4vw, 2.25rem);
+  --fs-hero: clamp(2.75rem, 1.85rem + 4.2vw, 4.75rem);
+
+  /* Layout */
+  --gutter: 1rem;
+  --container: 70rem;
+  --header-h: 64px;
+  --radius-sm: 4px;
+  --radius: 10px;
+  --section-pad: clamp(4rem, 3rem + 5vw, 7rem);
+  --ease: cubic-bezier(.22, .61, .36, 1);
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-h) + 12px);
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: 1.7;
+  font-variant-numeric: lining-nums;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Images stay inline by default: html2canvas measures font baselines with an
+   inline probe <img>, and a global `display:block` would shift all PDF text. */
+svg { display: block; max-width: 100%; }
+img { max-width: 100%; height: auto; }
+button { font: inherit; color: inherit; }
+a { color: var(--maroon); }
+p { margin: 0; }
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--maroon);
+}
+dl, dd { margin: 0; }
+
+/* Tamil never takes letter-spacing: it breaks conjuncts. */
+:lang(ta) { letter-spacing: 0; }
+
+/* ---------- Language toggling ---------- */
+html[data-lang="ta"] [data-l="en"],
+html[data-lang="en"] [data-l="ta"] { display: none !important; }
+
+/* ---------- Utilities ---------- */
+.container {
+  width: min(100% - 2 * var(--gutter), var(--container));
+  margin-inline: auto;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+:focus-visible {
+  outline: 2px solid var(--maroon);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 200;
+  padding: .6rem 1rem;
+  background: var(--maroon);
+  color: var(--on-maroon);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+.skip-link:focus { top: .75rem; }
+
+.noscript {
+  margin: 2rem auto;
+  max-width: 40rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 48px;
+  padding: .7rem 1.5rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
+}
+.btn[disabled], .btn[aria-busy="true"] { cursor: progress; opacity: .7; }
+
+.btn-primary { background: var(--maroon); color: var(--on-maroon); }
+.btn-primary:hover { background: var(--maroon-deep); }
+
+.btn-outline { background: transparent; color: var(--maroon); border-color: var(--maroon); }
+.btn-outline:hover { background: var(--maroon); color: var(--on-maroon); }
+
+.btn-gold { background: var(--gold); color: var(--maroon-ink); }
+.btn-gold:hover { background: #D3B272; }
+
+.btn-ghost { background: transparent; color: var(--maroon); border-color: var(--line); }
+.btn-ghost:hover { border-color: var(--maroon); }
+
+.btn-compact { min-height: 40px; padding: .45rem .8rem; gap: .4rem; }
+
+.link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .25rem .5rem;
+  background: none;
+  border: 0;
+  color: inherit;
+  font-size: var(--fs-sm);
+  text-decoration: underline;
+  text-decoration-color: rgba(197, 160, 89, .6);
+  text-underline-offset: 5px;
+  cursor: pointer;
+}
+.link-btn:hover { text-decoration-color: currentColor; }
+
+/* ---------- Ornaments ---------- */
+.ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  color: var(--gold);
+}
+.ornament::before,
+.ornament::after {
+  content: "";
+  width: 56px;
+  height: 1px;
+  background: currentColor;
+  opacity: .8;
+}
+.ornament svg { width: 44px; height: 27px; }
+
+.corner {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  background: url("../assets/decorations/corner.svg") no-repeat center / contain;
+  pointer-events: none;
+}
+.corner-tl { top: 10px; left: 10px; }
+.corner-tr { top: 10px; right: 10px; transform: scaleX(-1); }
+.corner-bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+.corner-br { bottom: 10px; right: 10px; transform: scale(-1, -1); }
+
+/* ==========================================================================
+   Header & navigation
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 249, 239, .94);
+  border-bottom: 1px solid transparent;
+  transition: border-color .3s var(--ease);
+}
+@supports (backdrop-filter: blur(1px)) {
+  .site-header { background: rgba(255, 249, 239, .82); backdrop-filter: saturate(1.2) blur(12px); }
+}
+.site-header.is-scrolled { border-bottom-color: var(--line-soft); }
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  height: var(--header-h);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-width: 0;
+  color: var(--maroon);
+  text-decoration: none;
+}
+.brand-mark { width: 34px; height: 21px; color: var(--gold); flex-shrink: 0; }
+.brand-name {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.125rem;
+  white-space: nowrap;
+}
+
+.nav-actions { display: flex; align-items: center; gap: .35rem; }
+
+.lang-switch { display: flex; align-items: center; font-size: var(--fs-sm); }
+.lang-switch button {
+  min-height: 40px;
+  padding: .35rem .45rem;
+  background: none;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.lang-switch button[aria-pressed="true"] {
+  color: var(--maroon);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
+.lang-sep { color: var(--gold); }
+
+.btn-compact-label { display: none; }
+
+.nav-toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: none;
+  border: 1px solid var(--line-soft);
+  border-radius: 50%;
+  color: var(--maroon);
+  cursor: pointer;
+}
+.nav-toggle .icon-close { display: none; }
+.nav-toggle[aria-expanded="true"] .icon-open { display: none; }
+.nav-toggle[aria-expanded="true"] .icon-close { display: block; }
+
+.primary-nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  display: none;
+  background: var(--ivory);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 18px 30px -24px rgba(58, 16, 25, .45);
+}
+.primary-nav.is-open { display: block; }
+.primary-nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: .25rem 0 1rem;
+  width: min(100% - 2 * var(--gutter), var(--container));
+}
+.primary-nav a {
+  display: block;
+  padding: .8rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--ink);
+  text-decoration: none;
+}
+.primary-nav a.is-active { color: var(--maroon); font-weight: 600; }
+
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  pointer-events: none;
+}
+.scroll-progress span {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+/* ==========================================================================
+   Hero · invitation card
+   ========================================================================== */
+.hero {
+  position: relative;
+  padding-block: 1.25rem 0;
+  overflow: hidden;
+}
+.hero + .section { padding-top: clamp(3.5rem, 2.5rem + 4vw, 6rem); }
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(197, 160, 89, .35) 1.1px, transparent 1.7px);
+  background-size: 24px 24px;
+  -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 45%, #000 15%, transparent 75%);
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 45%, #000 15%, transparent 75%);
+}
+.hero-lotus {
+  position: absolute;
+  left: 50%;
+  top: 6%;
+  width: min(110vw, 820px);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 120 / 72;
+  margin-left: calc(min(110vw, 820px) / -2);
+  color: var(--gold);
+  opacity: .1;
+}
+
+.invite-card {
+  position: relative;
+  padding: 2.5rem 1.25rem 2.75rem;
+  background: rgba(255, 253, 248, .78);
+  border: 1px solid var(--line);
+  outline: 1px solid var(--line-soft);
+  outline-offset: -7px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-areas: "intro" "portrait" "identity";
+  justify-items: center;
+  gap: 1.75rem;
+  text-align: center;
+}
+.hero-intro { grid-area: intro; display: grid; justify-items: center; gap: .3rem; }
+.hero-portrait { grid-area: portrait; }
+.hero-identity { grid-area: identity; display: grid; justify-items: center; gap: .9rem; }
+
+.hero-symbol {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--maroon);
+}
+.hero-blessing {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--maroon);
+}
+.hero-intro .ornament { margin-block: .4rem .2rem; }
+.hero-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.hero-name { display: grid; justify-items: center; gap: .2rem; }
+.hero-name-en {
+  font-family: var(--font-display);
+  font-size: var(--fs-hero);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -.01em;
+  color: var(--maroon);
+}
+.hero-name-ta {
+  font-family: var(--font-body);
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--gold-ink);
+}
+.hero-qualification {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  color: var(--ink-soft);
+}
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .75rem;
+  width: min(100%, 20rem);
+  margin-top: .6rem;
+}
+
+/* Arch-framed portrait */
+.hero-portrait {
+  position: relative;
+  width: min(68vw, 290px);
+  margin: 0;
+}
+.arch {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 50% 50% 0 0 / 37.5% 37.5% 0 0;
+  background: var(--gold-wash);
+}
+.arch img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.arch-frame {
+  position: absolute;
+  left: -6.667%;
+  top: 0;
+  width: 113.333%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 340 / 440;
+  margin-top: -6.667%; /* 20 viewBox units of 300 width, relative to width */
+  overflow: visible;
+  pointer-events: none;
+}
+.arch-line { fill: none; stroke: var(--gold); }
+.arch-line-outer { stroke-width: 1.6; }
+.arch-line-inner { stroke-width: .9; }
+.arch-lotus {
+  width: 64px;
+  height: 38px;
+  margin: 26px auto 0;
+  color: var(--gold);
+}
+
+/* Initial states for the load sequence (only when motion is allowed and JS runs). */
+.motion-ok [data-hero],
+.motion-ok .hero-portrait .arch,
+.motion-ok .invite-card > .corner { visibility: hidden; }
+.motion-ok .arch-line { stroke-dasharray: 1; stroke-dashoffset: 1; }
+
+/* ==========================================================================
+   Sections
+   ========================================================================== */
+.section {
+  position: relative;
+  padding-block: var(--section-pad);
+}
+.section--tint { background: var(--gold-wash); }
+
+.section-head {
+  text-align: center;
+  margin-bottom: clamp(2rem, 1.4rem + 2.2vw, 3.25rem);
+}
+.section-head h2 { font-size: var(--fs-xl); }
+.section-head .ornament { margin-top: .85rem; }
+
+/* ---------- Ledger (label · value rows, after the original biodata) ---------- */
+.ledger { display: grid; column-gap: 3.5rem; }
+.ledger--narrow { max-width: 46rem; margin-inline: auto; }
+
+.ledger-row {
+  display: grid;
+  grid-template-columns: minmax(7rem, 38%) 1fr;
+  column-gap: 1.25rem;
+  align-items: baseline;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--line-soft);
+}
+.ledger > .ledger-row:first-child { border-top: 1px solid var(--line-soft); }
+.ledger-row dt { font-size: var(--fs-sm); color: var(--ink-soft); }
+.ledger-row dd { font-weight: 500; color: var(--ink); overflow-wrap: anywhere; }
+
+/* Original Tamil text shown under the English rendering */
+.orig {
+  display: block;
+  margin-top: .15rem;
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  color: var(--gold-ink);
+}
+
+/* ---------- Education & career ---------- */
+.career-grid { display: grid; gap: 1rem; }
+.career-item {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: .1rem;
+  min-height: 96px;
+  padding: 1.15rem 1.25rem 1.15rem calc(1.25rem + 52px + 1rem);
+  background: var(--ivory-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+.career-item dt { font-size: var(--fs-sm); color: var(--ink-soft); }
+.career-item dd {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.career-icon {
+  position: absolute;
+  left: 1.25rem;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-top: -26px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  color: var(--maroon);
+}
+.career-icon .icon { width: 22px; height: 22px; stroke-width: 1.5; }
+
+/* ---------- Family ---------- */
+.parents {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+.parent {
+  position: relative;
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  background: var(--ivory-raised);
+  border: 1px solid var(--line);
+  outline: 1px solid var(--line-soft);
+  outline-offset: -6px;
+}
+.parent dl { display: grid; gap: 1rem; }
+.parent dt { font-size: var(--fs-sm); color: var(--ink-soft); }
+.parent dd { font-weight: 500; }
+.parent .parent-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.2rem + .9vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--maroon);
+}
+.parents-knot { display: none; color: var(--gold); }
+.parents-knot svg { width: 56px; height: 34px; }
+
+/* ==========================================================================
+   Horoscope band
+   ========================================================================== */
+.section--band {
+  background: var(--maroon);
+  color: var(--on-maroon);
+  margin-block: 14px;
+}
+.section--band::before,
+.section--band::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-top: 1px solid rgba(197, 160, 89, .7);
+  border-bottom: 1px solid rgba(197, 160, 89, .7);
+  pointer-events: none;
+}
+.section--band::before { top: 10px; }
+.section--band::after { bottom: 10px; }
+
+.band-edge {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: url("../assets/decorations/temple-border.svg") repeat-x 0 0 / 28px 14px;
+  pointer-events: none;
+}
+.band-edge--top { top: -13px; }
+.band-edge--bottom { bottom: -13px; transform: scaleY(-1); }
+
+.section--band .section-head h2 { color: var(--on-maroon); }
+.section--band :focus-visible { outline-color: var(--gold); }
+
+.horo-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 62rem;
+  margin: 0 auto clamp(2.5rem, 2rem + 2vw, 3.5rem);
+  border-top: 1px solid rgba(197, 160, 89, .5);
+}
+.horo-fact {
+  padding: 1.1rem .75rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(197, 160, 89, .5);
+}
+.horo-fact:nth-child(odd) { border-right: 1px solid rgba(197, 160, 89, .5); }
+.horo-fact dt { font-size: var(--fs-sm); color: var(--gold); }
+.horo-fact dd {
+  margin-top: .2rem;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--on-maroon);
+}
+.horo-fact .note,
+.section--band .orig {
+  display: block;
+  margin-top: .2rem;
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  color: var(--on-maroon-soft);
+}
+
+/* South Indian chart: fixed 4×4 grid, centre spans 2×2 */
+.charts {
+  display: grid;
+  justify-items: center;
+  gap: 2.75rem;
+}
+.chart {
+  width: 100%;
+  max-width: 440px;
+  margin: 0;
+}
+.chart-frame {
+  padding: 7px;
+  border: 1px solid rgba(197, 160, 89, .55);
+}
+.chart-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  padding: 1px;
+  aspect-ratio: 1;
+  background: var(--gold);
+}
+.chart-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .05rem;
+  min-width: 0;
+  padding: .5rem .2rem;
+  background: var(--maroon);
+  color: var(--on-maroon);
+  font-size: clamp(.82rem, .66rem + .7vw, 1.0625rem);
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+}
+.planet { display: block; }
+.chart-center {
+  grid-row: 2 / 4;
+  grid-column: 2 / 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  background: var(--maroon);
+  color: var(--gold);
+  font-size: clamp(1.15rem, .95rem + 1vw, 1.5rem);
+  font-weight: 600;
+}
+.chart-center svg { width: 46px; height: 28px; }
+.chart-dots {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.chart-dots circle { fill: var(--gold); }
+
+/* ==========================================================================
+   Gallery
+   ========================================================================== */
+.gallery {
+  list-style: none;
+  margin: 0 calc(var(--gutter) * -1);
+  padding: 0 var(--gutter) .5rem;
+  display: flex;
+  gap: .875rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.gallery::-webkit-scrollbar { display: none; }
+.gallery-item { flex: 0 0 80%; scroll-snap-align: center; }
+
+.gallery-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: var(--gold-wash);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.gallery-btn img { display: block; width: 100%; height: auto; }
+.gallery-btn::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(255, 249, 239, .75);
+  pointer-events: none;
+}
+.gallery-expand {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(58, 16, 25, .72);
+  color: var(--on-maroon);
+}
+.gallery-expand .icon { width: 18px; height: 18px; }
+.gallery-btn:focus-visible { outline-offset: 4px; }
+
+.gallery-hint {
+  margin-top: 1.25rem;
+  text-align: center;
+  font-size: var(--fs-sm);
+  color: var(--ink-soft);
+}
+
+/* ==========================================================================
+   Partner expectations
+   ========================================================================== */
+.expect-card {
+  position: relative;
+  max-width: 54rem;
+  margin-inline: auto;
+  padding: 3.25rem 1.5rem;
+  text-align: center;
+  background: var(--ivory-raised);
+  border: 1px solid var(--line);
+  outline: 1px solid var(--line-soft);
+  outline-offset: -8px;
+}
+.expect-list { display: grid; gap: 2rem; }
+.expect-item dt { font-size: var(--fs-sm); color: var(--ink-soft); }
+.expect-item dd {
+  margin-top: .35rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1.3vw, 2.125rem);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--maroon);
+}
+.expect-item .orig { font-family: var(--font-body); font-size: var(--fs-sm); }
+
+/* ==========================================================================
+   Contact
+   ========================================================================== */
+.contact-card {
+  display: grid;
+  justify-items: center;
+  gap: 1.25rem;
+  max-width: 46rem;
+  margin-inline: auto;
+  text-align: center;
+}
+.contact-label { font-size: var(--fs-sm); color: var(--ink-soft); }
+.contact-phone {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 1.6rem + 2.4vw, 3.125rem);
+  font-weight: 500;
+  font-variant-numeric: lining-nums;
+  line-height: 1.15;
+  color: var(--maroon);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.contact-address {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: .5rem;
+  max-width: 34rem;
+  color: var(--ink);
+}
+.contact-address .icon { margin-top: .3em; color: var(--gold-ink); }
+.contact-address .orig { text-align: inherit; }
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: .75rem;
+  width: min(100%, 20rem);
+  margin-top: .75rem;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  padding: 2.75rem 0 calc(2.5rem + env(safe-area-inset-bottom, 0px));
+  background: var(--maroon-deep);
+  color: var(--on-maroon);
+  text-align: center;
+}
+.footer-inner { display: grid; justify-items: center; gap: .75rem; }
+.footer-mark { width: 52px; height: 32px; color: var(--gold); }
+.footer-name { font-family: var(--font-display); font-size: var(--fs-md); }
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .25rem 1rem;
+  color: var(--on-maroon-soft);
+}
+.site-footer :focus-visible { outline-color: var(--gold); }
+
+/* ==========================================================================
+   Lightbox
+   ========================================================================== */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #240A10;
+  color: var(--on-maroon);
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+}
+.lightbox::backdrop { background: rgba(36, 10, 16, .9); }
+html.lb-open { overflow: hidden; }
+.lightbox[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.lb-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: max(.75rem, env(safe-area-inset-top, 0px)) 1rem .5rem;
+}
+.lb-count { font-size: var(--fs-sm); color: var(--on-maroon-soft); font-variant-numeric: tabular-nums; }
+.lb-stage {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 0 .75rem calc(1rem + env(safe-area-inset-bottom, 0px));
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.lb-img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 5.5rem);
+  max-height: calc(100dvh - 5.5rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  object-fit: contain;
+  -webkit-user-drag: none;
+}
+.lb-btn {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid rgba(197, 160, 89, .6);
+  border-radius: 50%;
+  background: rgba(100, 30, 45, .55);
+  color: var(--on-maroon);
+  cursor: pointer;
+}
+.lb-btn:hover { background: var(--maroon); }
+.lb-btn:focus-visible { outline-color: var(--gold); }
+.lb-nav { position: absolute; top: 50%; margin-top: -24px; }
+.lb-prev { left: .75rem; }
+.lb-next { right: .75rem; }
+
+/* ==========================================================================
+   Toast
+   ========================================================================== */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  z-index: 120;
+  max-width: calc(100% - 2rem);
+  padding: .75rem 1.25rem;
+  background: var(--maroon-deep);
+  color: var(--on-maroon);
+  border: 1px solid rgba(197, 160, 89, .6);
+  border-radius: 999px;
+  font-size: var(--fs-sm);
+  text-align: center;
+  opacity: 0;
+  transform: translate(-50%, 140%);
+  transition: transform .3s var(--ease), opacity .3s var(--ease);
+  pointer-events: none;
+}
+.toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
+/* ==========================================================================
+   A4 biodata sheet (PDF + print). Fixed px sizes: 794 × 1123 = A4 at 96 dpi.
+   Kept off-screen on screen; print.css brings it on-page.
+   ========================================================================== */
+.sheet-stage {
+  position: absolute;
+  top: 0;
+  left: -10000px;
+  width: 794px;
+  pointer-events: none;
+}
+.sheet {
+  position: relative;
+  width: 794px;
+  height: 1123px;
+  padding: 24px;
+  overflow: hidden;
+  background: #FFF9EF;
+  color: #2E1D20;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.sheet *, .sheet *::before, .sheet *::after { letter-spacing: 0; }
+.s-frame {
+  position: relative;
+  height: 100%;
+  padding: 6px;
+  border: 1.5px solid #C5A059;
+}
+.s-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 20px 34px 22px;
+  border: 1px solid rgba(197, 160, 89, .75);
+}
+.s-corner { position: absolute; width: 40px; height: 40px; }
+.s-corner-tl { top: 5px; left: 5px; }
+.s-corner-tr { top: 5px; right: 5px; transform: scaleX(-1); }
+.s-corner-bl { bottom: 5px; left: 5px; transform: scaleY(-1); }
+.s-corner-br { bottom: 5px; right: 5px; transform: scale(-1, -1); }
+
+.s-head { text-align: center; }
+.s-sym { font-size: 15px; font-weight: 600; line-height: 1.2; color: #641E2D; }
+.s-bless { font-size: 14.5px; font-weight: 600; line-height: 1.5; color: #641E2D; }
+.s-title { margin-top: 2px; font-family: var(--font-display); font-size: 23px; font-weight: 600; line-height: 1.35; color: #641E2D; }
+.s-orn { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 4px; }
+.s-orn span { width: 70px; height: 1px; background: #C5A059; }
+.s-orn img { width: 42px; height: 25px; }
+
+.s-top { display: grid; grid-template-columns: 186px 1fr; gap: 30px; align-items: start; }
+.s-photo {
+  position: relative;
+  width: 186px;
+  height: 244px;
+  padding: 5px;
+  border: 1px solid #C5A059;
+  border-radius: 93px 93px 3px 3px;
+}
+.s-photo img {
+  display: block;
+  width: 174px;
+  height: 232px;
+  border-radius: 87px 87px 2px 2px;
+}
+.s-id-name { font-size: 27px; font-weight: 700; line-height: 1.3; color: #641E2D; }
+.s-id-name.is-latin { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 30px; }
+.s-id-alt { font-size: 16px; font-weight: 600; line-height: 1.4; color: #8A6A2B; }
+.s-id-alt.is-latin { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 18px; }
+.s-id-qual { margin: 2px 0 10px; font-family: var(--font-display); font-size: 15px; color: #5E4A4E; }
+
+.s-h {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #641E2D;
+}
+.s-h::after { content: ""; flex: 1; height: 1px; background: rgba(197, 160, 89, .8); }
+
+.s-list { display: grid; }
+.s-row {
+  display: grid;
+  grid-template-columns: 128px 1fr;
+  gap: 10px;
+  padding: 3.5px 0;
+  border-bottom: 1px solid rgba(197, 160, 89, .3);
+}
+.s-row dt { color: #5E4A4E; font-size: 12.5px; line-height: 1.6; }
+.s-row dd { font-weight: 500; color: #2E1D20; }
+.s-note { display: block; font-size: 11px; font-weight: 400; color: #5E4A4E; }
+
+.s-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+
+.s-horo-grid { display: grid; grid-template-columns: 212px 212px 1fr; gap: 20px; align-items: start; margin-top: 6px; }
+.s-chart { margin: 0; }
+.s-chart .chart-frame { padding: 4px; border-color: #C5A059; }
+.s-chart .chart-grid { width: 202px; height: 202px; aspect-ratio: auto; background: #8A6A2B; }
+.s-chart .chart-cell {
+  padding: 4px 2px;
+  background: #FFF9EF;
+  color: #3A1019;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.s-chart .chart-center { background: #FFF9EF; color: #641E2D; font-size: 16px; gap: 3px; }
+.s-chart .chart-center img { width: 34px; height: 20px; }
+.s-facts { display: grid; gap: 7px; }
+.s-fact dt { font-size: 12px; color: #5E4A4E; line-height: 1.5; }
+.s-fact dd { font-size: 14px; font-weight: 600; color: #2E1D20; line-height: 1.45; }
+.s-fact .s-note { font-weight: 400; }
+
+.s-bottom .s-row { grid-template-columns: 128px 1fr; }
+.s-bottom > :only-child { grid-column: 1 / -1; }
+.s-bottom > :only-child .s-row { grid-template-columns: 160px 1fr; }
+.s-phone { font-size: 15px; font-weight: 700; color: #641E2D; }
